@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-stadium-dark text-white font-stadium;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .stadium-card {
+    @apply bg-stadium-light border border-cricket-green/20 rounded-xl shadow-xl backdrop-blur-sm;
+  }
+  
+  .gold-accent {
+    @apply bg-gradient-to-r from-cricket-gold to-yellow-400 text-stadium-dark;
+  }
+  
+  .team-card {
+    @apply stadium-card p-6 hover:border-cricket-green/50 transition-all duration-300 hover:shadow-2xl hover:shadow-cricket-green/20;
+  }
+  
+  .player-card {
+    @apply stadium-card p-4 hover:border-cricket-gold/50 transition-all duration-300 hover:shadow-xl hover:shadow-cricket-gold/20 cursor-pointer;
+  }
+  
+  .category-badge {
+    @apply px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider;
+  }
+  
+  .auction-button {
+    @apply gold-accent px-6 py-3 rounded-lg font-bold text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200;
+  }
+  
+  .glow-effect {
+    @apply animate-glow;
+  }
+}
